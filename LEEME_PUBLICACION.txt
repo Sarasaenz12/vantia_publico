@@ -1,15 +1,13 @@
-VANTIA 2027 | CATÁLOGO PARA ODONTÓLOGOS Y SERVICIOS ESPECIALIZADOS
+VANTIA 2027 | GUIA DE TRATAMIENTOS PARA PACIENTES
 
 CONTENIDO
-- index.html: menú con buscador y categorías
-- productos/: 50 fichas comerciales HTML independientes
-- imagenes/: imágenes asignadas a los productos en el catálogo
-- estilos.css: diseño responsivo
+- index.html: guia con buscador y tipos de tratamiento (sin precios)
+- productos/: 50 fichas informativas HTML independientes
+- imagenes/: imagenes ilustrativas
+- estilos.css: diseno claro y responsivo
 
 USO
-1. Descomprime el ZIP y abre index.html para verlo en tu equipo.
-2. Para publicar en Linktree, sube la carpeta completa a un alojamiento web estático (por ejemplo, Netlify Drop o Cloudflare Pages).
-3. Copia la URL pública del menú y pégala en Linktree. No basta con subir el ZIP directamente a Linktree.
-4. Cada ficha tiene su propia URL para compartir individualmente.
-5. Los precios y descripciones proceden del catálogo elaborado anteriormente y del Excel aprobado el 24 de noviembre de 2026.
-6. Las imágenes son ilustrativas; no se deben presentar como fotografías clínicas comprobadas.
+1. Abre index.html para verlo en tu equipo.
+2. Para publicar, sube la carpeta completa a un alojamiento web estatico (Netlify Drop, Cloudflare Pages, GitHub Pages) y comparte la URL.
+3. Cada ficha tiene su propia URL para compartir individualmente.
+4. Las imagenes son ilustrativas; no son fotografias clinicas.
