@@ -3,7 +3,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap">
-<link rel="icon" type="image/png" href="../imagenes/vantia-favicon.png"><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Reparación parcial (onlay o inlay) que restaura solo la zona dañada y conserva la mayor parte de tu diente natural. Elaborada en zirconia multicapa: mayor resistencia, con estética media." name="description"/><title>Incrustación Zirconio (Multi Layer - Estético LT) / Onlay - Inlay ★★ | VANTIA 2027</title><style>/* ===== VANTIA 2027 · Identidad de marca =====
+<link rel="icon" type="image/png" href="../imagenes/vantia-favicon.png"><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Reparación parcial (onlay o inlay) que restaura solo la zona dañada y conserva la mayor parte de tu diente natural. Elaborada en zirconia multicapa: mayor resistencia, con estética media." name="description"/><title>Incrustación Zirconio (Multi Layer - Estético LT) / Onlay - Inlay | VANTIA 2027</title><style>/* ===== VANTIA 2027 · Identidad de marca =====
    Negro profundo #08080A · Oro VANTIA #D49E2E · Blanco técnico #FFFFFF · Azul digital #009EFF
    Montserrat (títulos) · Source Sans 3 (texto) */
 :root{color-scheme:dark;--black:#08080A;--panel:#101014;--panel2:#15151a;--gold:#D49E2E;--gold-hi:#E8B94E;--gold-lo:#9C6F17;--blue:#009EFF;--white:#fff;--muted:#a9a9b2;--line:rgba(212,158,46,.22);--head:'Montserrat','Segoe UI',Arial,sans-serif;--body:'Source Sans 3','Segoe UI',Arial,sans-serif}
@@ -130,5 +130,27 @@ h1:after{background:linear-gradient(90deg,var(--blue),var(--gold) 60%,transparen
 .modal-box{border-radius:24px}
 .top+.layout{margin-top:34px}
 :root{--malla:url(../imagenes/vantia-malla.jpg)}
-</style></head><body><main class="wrap"><div class="top"><header class="bar"><a class="logo" href="../index.html" aria-label="Volver al menú"><img src="../imagenes/vantia-logo.png" alt="VANTIA · Laboratorio Dental Digital"></a><a class="link" href="../index.html">← Volver al menú</a></header><section class="hero"><div class="eyebrow">Incrustaciones</div><h1>Incrustación Zirconio (Multi Layer - Estético LT) / Onlay - Inlay ★★</h1></section></div><section class="layout"><img alt="Incrustación Zirconio (Multi Layer - Estético LT) / Onlay - Inlay ★★" class="photo" src="../imagenes/image28.jpg"/><div class="panel"><div class="eyebrow">Sobre este tratamiento</div><p>Reparación parcial (onlay o inlay) que restaura solo la zona dañada y conserva la mayor parte de tu diente natural. Elaborada en zirconia multicapa: mayor resistencia, con estética media.</p><ul class="facts"><li>Restauración parcial del diente</li><li>Material: Zirconia multicapa</li><li>Nivel estético VANTIA: 2 de 5</li><li>Fabricación digital de alta precisión</li></ul><p class="smallnote">Tu odontólogo define cuál es la mejor opción para tu caso. Las estrellas son la escala estética de VANTIA y sirven de referencia; tu odontólogo te ayudará a elegir.</p><div class="actions"><a class="btn alt" href="../index.html">Ver otros tratamientos</a></div></div></section><footer class="footer">VANTIA 2027 · Información de carácter general con imágenes ilustrativas. Tu odontólogo es quien indica el tratamiento más adecuado para ti.</footer></main>
+
+/* --- fotos sin franjas: recorte + fondo difuminado que las integra --- */
+.ph{position:relative;overflow:hidden;aspect-ratio:4/3;background:#0c0c10}
+.ph .bg{position:absolute;inset:-24px;background-size:cover;background-position:center;filter:blur(24px) brightness(.55) saturate(1.1)}
+.ph img,.card .ph img{position:relative;display:block;width:100%;height:100%;object-fit:contain;background:transparent}
+.ph.fill .bg{display:none}
+.ph.fill img,.card .ph.fill img{object-fit:cover}
+.ph.photo img{border-radius:0}
+.ph.photo{aspect-ratio:4/3}
+/* --- insignia de estrellas --- */
+.badge{display:inline-flex;align-items:center;gap:8px;margin:9px 0 3px;padding:4px 12px 4px 10px;border-radius:999px;border:1px solid rgba(212,158,46,.5);background:rgba(212,158,46,.1);font-family:var(--head);font-size:11px;font-weight:600;line-height:1.2;color:var(--gold-hi)}
+.badge[hidden]{display:none}
+.badge .on{color:var(--gold);letter-spacing:1px;font-size:12px}
+.badge .off{color:rgba(255,255,255,.22);letter-spacing:1px;font-size:12px;margin-left:-8px}
+.hero .badge{display:flex;width:max-content;max-width:100%;margin:4px 0 12px;font-size:12px}
+.modal .badge{margin:0 0 16px;font-size:12px}
+/* --- latido suave del botón de ordenar --- */
+@keyframes fab-beat{0%,40%,100%{transform:scale(1)}8%{transform:scale(1.14)}16%{transform:scale(1)}24%{transform:scale(1.09)}32%{transform:scale(1)}}
+@keyframes fab-ring{0%{box-shadow:0 6px 18px rgba(0,0,0,.55),0 0 0 0 rgba(212,158,46,.55)}60%,100%{box-shadow:0 6px 18px rgba(0,0,0,.55),0 0 0 16px rgba(212,158,46,0)}}
+.order-fab .hand{animation:fab-beat 3.2s ease-in-out infinite,fab-ring 3.2s ease-out infinite}
+.order-fab:hover .hand{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.order-fab .hand{animation:none}}
+</style></head><body><main class="wrap"><div class="top"><header class="bar"><a class="logo" href="../index.html" aria-label="Volver al menú"><img src="../imagenes/vantia-logo.png" alt="VANTIA · Laboratorio Dental Digital"></a><a class="link" href="../index.html">← Volver al menú</a></header><section class="hero"><div class="eyebrow">Incrustaciones</div><h1>Incrustación Zirconio (Multi Layer - Estético LT) / Onlay - Inlay</h1><div class="badge" aria-label="Nivel estético 2 de 5: Mayor resistencia"><span class="on">★★</span><span class="off">★★★</span></div></section></div><section class="layout"><div class="ph photo"><div class="bg" style="background-image:url(../imagenes/image28.jpg)"></div><img alt="Incrustación Zirconio (Multi Layer - Estético LT) / Onlay - Inlay" src="../imagenes/image28.jpg"></div><div class="panel"><div class="eyebrow">Sobre este tratamiento</div><p>Reparación parcial (onlay o inlay) que restaura solo la zona dañada y conserva la mayor parte de tu diente natural. Elaborada en zirconia multicapa: mayor resistencia, con estética media.</p><ul class="facts"><li>Restauración parcial del diente</li><li>Material: Zirconia multicapa</li><li>Nivel estético VANTIA: 2 de 5</li><li>Fabricación digital de alta precisión</li></ul><p class="smallnote">Tu odontólogo define cuál es la mejor opción para tu caso. Las estrellas son la escala estética de VANTIA y sirven de referencia; tu odontólogo te ayudará a elegir.</p><div class="actions"><a class="btn alt" href="../index.html">Ver otros tratamientos</a></div></div></section><footer class="footer">VANTIA 2027 · Información de carácter general con imágenes ilustrativas. Tu odontólogo es quien indica el tratamiento más adecuado para ti.</footer></main>
 </body></html>

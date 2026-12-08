@@ -130,5 +130,27 @@ h1:after{background:linear-gradient(90deg,var(--blue),var(--gold) 60%,transparen
 .modal-box{border-radius:24px}
 .top+.layout{margin-top:34px}
 :root{--malla:url(../imagenes/vantia-malla.jpg)}
-</style></head><body><main class="wrap"><div class="top"><header class="bar"><a class="logo" href="../index.html" aria-label="Volver al menú"><img src="../imagenes/vantia-logo.png" alt="VANTIA · Laboratorio Dental Digital"></a><a class="link" href="../index.html">← Volver al menú</a></header><section class="hero"><div class="eyebrow">Componentes de titanio</div><h1>Definición de aditamentos para Implantes desconocidos (Paquete incluye: Transfer, Análogo)</h1></section></div><section class="layout"><img alt="Definición de aditamentos para Implantes desconocidos (Paquete incluye: Transfer, Análogo)" class="photo" src="../imagenes/image21.jpg"/><div class="panel"><div class="eyebrow">Sobre este tratamiento</div><p>Servicio para identificar el aditamento correcto cuando no se conoce el implante. Incluye transfer y análogo, para poder planear tu prótesis con precisión.</p><ul class="facts"><li>Identificación de aditamentos</li><li>Incluye transfer y análogo</li><li>Útil con implantes desconocidos</li></ul><p class="smallnote">Tu odontólogo define cuál es la mejor opción para tu caso.</p><div class="actions"><a class="btn alt" href="../index.html">Ver otros tratamientos</a></div></div></section><footer class="footer">VANTIA 2027 · Información de carácter general con imágenes ilustrativas. Tu odontólogo es quien indica el tratamiento más adecuado para ti.</footer></main>
+
+/* --- fotos sin franjas: recorte + fondo difuminado que las integra --- */
+.ph{position:relative;overflow:hidden;aspect-ratio:4/3;background:#0c0c10}
+.ph .bg{position:absolute;inset:-24px;background-size:cover;background-position:center;filter:blur(24px) brightness(.55) saturate(1.1)}
+.ph img,.card .ph img{position:relative;display:block;width:100%;height:100%;object-fit:contain;background:transparent}
+.ph.fill .bg{display:none}
+.ph.fill img,.card .ph.fill img{object-fit:cover}
+.ph.photo img{border-radius:0}
+.ph.photo{aspect-ratio:4/3}
+/* --- insignia de estrellas --- */
+.badge{display:inline-flex;align-items:center;gap:8px;margin:9px 0 3px;padding:4px 12px 4px 10px;border-radius:999px;border:1px solid rgba(212,158,46,.5);background:rgba(212,158,46,.1);font-family:var(--head);font-size:11px;font-weight:600;line-height:1.2;color:var(--gold-hi)}
+.badge[hidden]{display:none}
+.badge .on{color:var(--gold);letter-spacing:1px;font-size:12px}
+.badge .off{color:rgba(255,255,255,.22);letter-spacing:1px;font-size:12px;margin-left:-8px}
+.hero .badge{display:flex;width:max-content;max-width:100%;margin:4px 0 12px;font-size:12px}
+.modal .badge{margin:0 0 16px;font-size:12px}
+/* --- latido suave del botón de ordenar --- */
+@keyframes fab-beat{0%,40%,100%{transform:scale(1)}8%{transform:scale(1.14)}16%{transform:scale(1)}24%{transform:scale(1.09)}32%{transform:scale(1)}}
+@keyframes fab-ring{0%{box-shadow:0 6px 18px rgba(0,0,0,.55),0 0 0 0 rgba(212,158,46,.55)}60%,100%{box-shadow:0 6px 18px rgba(0,0,0,.55),0 0 0 16px rgba(212,158,46,0)}}
+.order-fab .hand{animation:fab-beat 3.2s ease-in-out infinite,fab-ring 3.2s ease-out infinite}
+.order-fab:hover .hand{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.order-fab .hand{animation:none}}
+</style></head><body><main class="wrap"><div class="top"><header class="bar"><a class="logo" href="../index.html" aria-label="Volver al menú"><img src="../imagenes/vantia-logo.png" alt="VANTIA · Laboratorio Dental Digital"></a><a class="link" href="../index.html">← Volver al menú</a></header><section class="hero"><div class="eyebrow">Componentes de titanio</div><h1>Definición de aditamentos para Implantes desconocidos (Paquete incluye: Transfer, Análogo)</h1></section></div><section class="layout"><div class="ph photo"><div class="bg" style="background-image:url(../imagenes/image21.jpg)"></div><img alt="Definición de aditamentos para Implantes desconocidos (Paquete incluye: Transfer, Análogo)" src="../imagenes/image21.jpg"></div><div class="panel"><div class="eyebrow">Sobre este tratamiento</div><p>Servicio para identificar el aditamento correcto cuando no se conoce el implante. Incluye transfer y análogo, para poder planear tu prótesis con precisión.</p><ul class="facts"><li>Identificación de aditamentos</li><li>Incluye transfer y análogo</li><li>Útil con implantes desconocidos</li></ul><p class="smallnote">Tu odontólogo define cuál es la mejor opción para tu caso.</p><div class="actions"><a class="btn alt" href="../index.html">Ver otros tratamientos</a></div></div></section><footer class="footer">VANTIA 2027 · Información de carácter general con imágenes ilustrativas. Tu odontólogo es quien indica el tratamiento más adecuado para ti.</footer></main>
 </body></html>
