@@ -173,7 +173,7 @@ h1:after{background:linear-gradient(90deg,var(--blue),var(--gold) 60%,transparen
 .chip:hover{border-color:var(--blue)}
 .chip.on{background:linear-gradient(135deg,#27b0ff,var(--blue) 60%,#0083d9);color:#fff}
 .chip.on small{color:rgba(255,255,255,.8)}
-</style>
+.card{cursor:pointer}</style>
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -917,7 +917,7 @@ h1:after{background:linear-gradient(90deg,var(--blue),var(--gold) 60%,transparen
       if (location.hash.startsWith('#ficha-')) history.replaceState(null, '', location.pathname + location.search);
     }
     document.addEventListener('click', e => {
-      const a = e.target.closest('[data-ficha]');
+      const a = e.target.closest('[data-ficha]') || (e.target.closest('.card') || { querySelector: () => null }).querySelector('[data-ficha]');
       if (a) { e.preventDefault(); abrirFicha(a.dataset.ficha); }
     });
     $('#m-close').addEventListener('click', cerrarFicha);
